@@ -73,7 +73,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;pa
 #papers h3{font-size:clamp(1.35rem,2.1vw,1.9rem);line-height:1.2;margin:64px 0 24px}#papers div>h3:first-of-type{margin-top:0}
 .pubs li{padding-bottom:32px}.pubs a{display:block;font-size:clamp(1.15rem,1.55vw,1.4rem);line-height:1.32;margin-bottom:6px;text-decoration:none;text-wrap:pretty}.pubs a:hover{text-decoration:underline;text-decoration-thickness:1px}.pubs cite{font-style:normal}.pubs p{margin-top:8px;max-width:40em}
 #new{margin-bottom:64px}
-@media(max-width:1200px){.links{grid-template-columns:repeat(2,auto)}}
+@media(max-width:1200px){.links{grid-template-columns:repeat(2,minmax(max-content,1fr))}}
 @media(min-width:760px) and (max-width:800px){.links{grid-template-columns:repeat(5,auto);column-gap:12px}}
 
 /* ---- motion: five quiet moves. Text is never hidden, and everything is still when the visitor asks for less motion. ---- */
